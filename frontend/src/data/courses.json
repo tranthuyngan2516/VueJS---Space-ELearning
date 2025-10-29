@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Microservice Full Series",
+    "description": "🚀 Khoá học Microservice Full Series với Java Spring Boot – thực chiến 🔥",
+    "price": "9.999.000đ",
+    "type": "PAID",
+    "mode": "self-paced",
+    "language": "vi",
+    "image": "/images/Microservice_Full_Series_Banner.png",
+    "to": "/courses/microservice-full-series"
+  },
+  {
+    "id": 2,
+    "title": "Java Core Nâng Cao Thực Chiến - Full Version",
+    "description": "🚀 Khoá học Java Core nâng cao thực chiến – dành cho người đã có kiến thức.",
+    "price": "999.000đ",
+    "type": "PAID",
+    "mode": "self-paced",
+    "language": "vi",
+    "image": "/images/Java_Core_Banner.png",
+    "to": "/courses/java-core"
+  },
+  {
+    "id": 3,
+    "title": "Java Backend Full Steps",
+    "description": "🚀 Khoá học Java Backend Full Steps giúp bạn chinh phục con đường backend developer.",
+    "price": "99.999đ",
+    "type": "PAID",
+    "mode": "self-paced",
+    "language": "vi",
+    "image": "/images/Java_Backend_Full_Steps_Banner.png",
+    "to": "/courses/java-backend-full-step"
+  },
+  {
+    "id": 4,
+    "title": "Java SpringBoot Step by Step",
+    "description": "🚀 Khoá học giúp bạn thành thạo Spring Boot qua dự án thực tế.",
+    "price": "99.000đ",
+    "type": "PAID",
+    "mode": "self-paced",
+    "language": "vi",
+    "image": "/images/Spring_Boot_Step_by_Step_Banner.png",
+    "to": "/courses/java-springboot"
+  },
+  {
+    "id": 5,
+    "title": "Backend Security",
+    "description": "🚀 Học cách bảo mật API backend – phòng chống tấn công mạng.",
+    "price": "599.000đ",
+    "type": "PAID",
+    "mode": "self-paced",
+    "language": "vi",
+    "image": "/images/Backend_Security.png",
+    "to": "/courses/backend-security"
+  }
+]

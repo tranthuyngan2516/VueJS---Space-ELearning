@@ -1,0 +1,248 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin",
+      "role": "admin",
+      "email": "admin@gmail.com"
+    },
+    {
+      "id": "2",
+      "username": "trngan",
+      "password": "123456",
+      "role": "student",
+      "firstName": "Ngân",
+      "lastName": "Trần",
+      "email": "thngan@gmail.com",
+      "avatar": "https://res.cloudinary.com/dkopskkmj/image/upload/v1761519435/fcnrgysjft2sown0tka5.jpg",
+      "gender": ""
+    },
+    {
+      "id": "1760547454566",
+      "username": "abcd",
+      "password": "123456",
+      "role": "student",
+      "firstName": "Ngân",
+      "lastName": "Trần",
+      "email": "abc@gmail.com",
+      "avatar": "https://res.cloudinary.com/dkopskkmj/image/upload/v1761289924/umjgilsjklz8vsvsgha0.png",
+      "gender": "other"
+    },
+    {
+      "id": "1761357241369",
+      "role": "student",
+      "username": "thngan",
+      "password": "1234567",
+      "firstName": "Ngân",
+      "lastName": "Trần",
+      "email": "tranthuyngan2516@gmail.com",
+      "createdAt": 1761357241369,
+      "avatar": "https://res.cloudinary.com/dkopskkmj/image/upload/v1761553907/egu0ngnkfwbdki9al3sc.jpg",
+      "gender": "male"
+    }
+  ],
+  "courses": [
+    {
+      "title": "Microservice Full Series",
+      "description": "🚀 Khoá học Microservice Full Series với Java Spring Boot – thực chiến 🔥",
+      "category": "DevOps",
+      "price": "9999000",
+      "type": "PAID",
+      "mode": "self-paced",
+      "language": "vi",
+      "image": "https://res.cloudinary.com/dkopskkmj/image/upload/v1761151871/dnptuperebn5op8bufrw.png",
+      "status": "AVAILABLE",
+      "createdAt": null,
+      "updatedAt": 1761413388343,
+      "id": "1",
+      "to": "/courses/microservice-full-series"
+    },
+    {
+      "title": "Java Core Nâng Cao Thực Chiến - Full Version",
+      "description": "🚀 Khoá học Java Core nâng cao thực chiến – dành cho người đã có kiến thức.",
+      "price": "999000",
+      "type": "PAID",
+      "mode": "self-paced",
+      "language": "vi",
+      "image": "/images/Java_Core_Banner.png",
+      "createdAt": null,
+      "updatedAt": 1760944166111,
+      "id": "2",
+      "category": "Java",
+      "to": "/courses/java-core-nang-cao-thuc-chien-full-version",
+      "status": "AVAILABLE"
+    },
+    {
+      "title": "Java Backend Full Steps",
+      "description": "🚀 Khoá học Java Backend Full Steps giúp bạn chinh phục con đường backend developer.",
+      "price": "999000",
+      "type": "PAID",
+      "mode": "self-paced",
+      "language": "vi",
+      "image": "https://res.cloudinary.com/dkopskkmj/image/upload/v1760793663/qluznxpuojq0ydhdzshf.png",
+      "createdAt": null,
+      "updatedAt": 1760799531957,
+      "id": "3",
+      "category": "Java",
+      "to": "/courses/lap-trinh-java-backend-full-step",
+      "status": "AVAILABLE"
+    },
+    {
+      "title": "Java SpringBoot Step by Step",
+      "description": "🚀 Khoá học giúp bạn thành thạo Spring Boot qua dự án thực tế.",
+      "price": "99000",
+      "type": "PAID",
+      "mode": "self-paced",
+      "language": "vi",
+      "image": "/images/Spring_Boot_Step_by_Step_Banner.png",
+      "createdAt": null,
+      "updatedAt": 1760944146769,
+      "id": "4",
+      "category": "Java",
+      "to": "/courses/phat-trien-ung-dung-spring-boot-step-by-step",
+      "status": "AVAILABLE"
+    },
+    {
+      "title": "Backend Security",
+      "description": "🚀 Học cách bảo mật API backend – phòng chống tấn công mạng.",
+      "price": "599000",
+      "type": "PAID",
+      "mode": "self-paced",
+      "language": "vi",
+      "image": "/images/Backend_Security.png",
+      "createdAt": null,
+      "updatedAt": 1760944176922,
+      "id": "5",
+      "category": "Security",
+      "to": "/courses/chuyen-gia-bao-mat-ung-dung",
+      "status": "AVAILABLE"
+    },
+    {
+      "title": "Progra‌ming course",
+      "description": "Progra‌ming course",
+      "category": "Database",
+      "price": "0",
+      "type": "FREE",
+      "mode": "self-paced",
+      "language": "vi",
+      "image": "https://res.cloudinary.com/dkopskkmj/image/upload/v1761349870/g8vtwc9j033aejhjkevf.jpg",
+      "status": "AVAILABLE",
+      "createdAt": 1761154395164,
+      "updatedAt": 1761413538953,
+      "id": "ee0a"
+    },
+    {
+      "title": "Lập trình web",
+      "description": "Lập trình webLập trình webLập trình web",
+      "category": "Other",
+      "price": "0",
+      "type": "FREE",
+      "mode": "self-paced",
+      "language": "vi",
+      "image": "https://res.cloudinary.com/dkopskkmj/image/upload/v1761519790/fnnbbapdwwsnvqvjyrhg.jpg",
+      "status": "DISCONTINUED",
+      "createdAt": 1761519795702,
+      "updatedAt": 1761551674510,
+      "id": "4843"
+    },
+    {
+      "title": "Lập trình java",
+      "description": "Lập trình javaLập trình javaLập trình javaLập trình java",
+      "category": "Java",
+      "price": "299000",
+      "type": "PAID",
+      "mode": "self-paced",
+      "language": "en",
+      "image": "https://res.cloudinary.com/dkopskkmj/image/upload/v1761553665/soyhwpud7w5ififosgex.jpg",
+      "status": "DISCONTINUED",
+      "createdAt": 1761553667462,
+      "updatedAt": 1761553695798,
+      "id": "5c29"
+    }
+  ],
+  "comments": [
+    {
+      "id": "d31f",
+      "courseId": "5",
+      "userId": "2",
+      "username": "trngan",
+      "role": "student",
+      "text": "hay lắm bác ợ!!",
+      "parentId": null,
+      "likes": 0,
+      "createdAt": 1760635751085
+    },
+    {
+      "id": "4366",
+      "courseId": "1",
+      "userId": "1",
+      "text": "ok",
+      "parentId": null,
+      "likes": 0,
+      "createdAt": 1761029680910
+    },
+    {
+      "id": "2c50",
+      "courseId": "1",
+      "userId": "2",
+      "text": "hello",
+      "parentId": null,
+      "likes": 0,
+      "createdAt": 1761519465784
+    },
+    {
+      "id": "a0a0",
+      "courseId": "2",
+      "userId": "1761357241369",
+      "text": "test",
+      "parentId": null,
+      "likes": 0,
+      "createdAt": 1761553815808
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "70f3",
+      "userId": "1760547454566",
+      "courseId": "1",
+      "purchasedAt": 1760630163828
+    },
+    {
+      "id": "c5be",
+      "userId": "1760547454566",
+      "courseId": "5",
+      "purchasedAt": 1760630260370
+    },
+    {
+      "id": "5847",
+      "userId": "2",
+      "courseId": "5",
+      "purchasedAt": 1760635712306
+    },
+    {
+      "id": "3c1c",
+      "userId": "2",
+      "courseId": "4",
+      "purchasedAt": 1760688972950
+    },
+    {
+      "id": "2661",
+      "userId": "1761357241369",
+      "courseId": null,
+      "amountPaid": 120000,
+      "createdAt": 1761411779806,
+      "gateway": "VNPAY",
+      "status": "PAID"
+    },
+    {
+      "id": "5f6f",
+      "userId": "2",
+      "courseId": "1",
+      "amountPaid": 9999000,
+      "createdAt": 1761519321348,
+      "gateway": "VNPAY",
+      "status": "PAID"
+    }
+  ]
+}

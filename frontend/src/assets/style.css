@@ -1,0 +1,98 @@
+.brand-name {
+  color: #129064;
+}
+body {
+  background-color: #fff !important;
+}
+.navbar {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  min-height: 30px;
+}
+
+.navtab-text {
+  font-weight: bold;
+}
+
+.signnav-btn {
+  text-decoration: none;
+  font-weight: bold;
+}
+.signnav-btn {
+  color: #ffffff;
+}
+
+.signnav-btn {
+  color: #000;
+}
+
+.home-course-title {
+  margin-top: 100px;
+  font-weight: bold;
+}
+
+.page-content {
+  padding-top: 64px;
+}
+.navbar .nav-link,
+ .navbar .navbar-brand {
+  color: #fff ;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:focus {
+  color: #129064;
+}
+
+.navbar .nav-link:hover {
+  color: #20c997;
+}
+
+@media (max-width: 576px) {
+  .navbar .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+  }
+}
+
+
+
+ .navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+ .navbar .btn {
+  color: #129064 ;
+}
+
+.btn {
+  color: #ffffff;
+}
+
+.course-card .btn {
+  color: inherit !important;
+}
+
+.course-card .btn-outline-primary {
+  color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  background-color: transparent !important;
+}
+.course-card .btn-outline-primary:hover {
+  color: #fff !important;
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+}
+
+.course-card .btn-outline-secondary {
+  color: var(--bs-secondary) !important;
+  border-color: var(--bs-secondary) !important;
+  background-color: transparent !important;
+}
+.course-card .btn-outline-secondary:hover {
+  color: #fff !important;
+  background-color: var(--bs-secondary) !important;
+  border-color: var(--bs-secondary) !important;
+}
+
+.course-card .btn { color: inherit !important; }

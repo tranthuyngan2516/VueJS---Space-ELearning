@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+    "types": ["vite/client"],
+    "lib": ["ES2020", "DOM"]
+  },
+   "include": ["src/**/*.js", "src/**/*.jsx", "src/**/*.vue"],
+     "exclude": ["node_modules", "dist"],
+  "vueCompilerOptions": {
+    "globalTypesPath": "./src/vue-global.d.ts"
+  }
+}

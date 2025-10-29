@@ -1,0 +1,50 @@
+@import "./base.css";
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+.custom-btn {
+  background-color: #2e2e2e;
+  color: #b0c4de;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.custom-border { border-bottom: 0.5px solid rgba(0, 0, 0, 0.1); }
+
+/* @media (hover: hover) {
+  a:hover { background-color: hsla(160, 100%, 37%, 0.2); }
+} */
+
+/* ===== Layout full-height + navbar fixed ===== */
+:root { --nav-h: 56px; }            /* cao navbar */
+
+html, body, #app { height: 100%; }
+body { margin: 0; }                  /* bỏ margin mặc định */
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* phần router-view (đặt class="page" trong App.vue) */
+main.page {
+  flex: 1 0 auto;
+  padding-top: var(--nav-h);
+  min-height: calc(100vh - var(--nav-h));
+  display: flex;
+  flex-direction: column;
+}
+
+/* footer tự dính đáy khi nội dung ngắn */
+footer { margin-top: auto; }
